@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Johnson - Full Stack Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Placeholder styling for a generic profile icon */
+        .profile-icon {
+            font-size: 8rem;
+            color: #3b82f6; /* Blue-500 equivalent */
+            display: inline-block;
+            line-height: 1;
+        }
+        /* Style for the scrollbar (optional, but improves appearance on some browsers) */
+        .overflow-x-auto::-webkit-scrollbar {
+            height: 8px;
+        }
+        .overflow-x-auto::-webkit-scrollbar-thumb {
+            background: #cbd5e1; /* gray-300 */
+            border-radius: 10px;
+        }
+        .overflow-x-auto::-webkit-scrollbar-track {
+            background: #f1f5f9; /* gray-100 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header id="home" class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#home" class="text-xl font-bold text-gray-900">ALEX JOHNSON</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-blue-600">Home</a>
+                <a href="#projects" class="hover:text-blue-600">Projects</a>
+                <a href="#about" class="hover:text-blue-600">About</a>
+                <a href="#skills" class="hover:text-blue-600">Skills</a>
+                <a href="#contact" class="hover:text-blue-600">Contact</a>
+            </div>
+            <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300">Hire Me</a>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <section class="min-h-screen flex items-center pt-24 pb-12">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-blue-600 font-semibold uppercase tracking-wider">
+                        Full Stack Developer
+                    </p>
+                    <h1 class="text-6xl font-extrabold text-gray-900 leading-tight">
+                        Hello, I'm <br> Alex Johnson
+                    </h1>
+                    <p class="text-xl text-gray-600">
+                        I build robust, scalable web applications from the ground up. Skilled in React, Node.js, and modern database design, I deliver performant, end-to-end solutions.
+                    </p>
+                    <div class="flex space-x-4 pt-4">
+                        <a href="#projects" class="bg-gray-900 text-white px-6 py-3 rounded-lg text-lg hover:bg-gray-700 transition duration-300">View Work</a>
+                        <a href="#contact" class="border border-gray-300 text-gray-900 px-6 py-3 rounded-lg text-lg hover:bg-gray-100 transition duration-300">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="relative flex justify-center items-center">
+                    <div class="profile-icon">👤</div>
+                    <p class="text-gray-500 mt-4">
+                        *Replace this profile with a photo
+                    </p>
+
+                    <div class="absolute bottom-[-50px] left-0 right-0 flex justify-around mt-8">
+                        <div class="bg-white p-4 rounded-lg shadow-xl text-center">
+                            <h4 class="font-bold">Specialist</h4>
+                            <p class="text-sm text-gray-600">Full Stack Development</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-xl text-center">
+                            <h4 class="font-bold">Focus</h4>
+                            <p class="text-sm text-gray-600">Scalability & Performance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <section id="projects" class="py-20">
+    <h2 class="text-4xl font-bold mb-2">Portfolio</h2>
+    <h3 class="text-2xl font-semibold text-blue-600 mb-6">Featured Projects</h3>
+    <p class="max-w-3xl text-gray-600 mb-8">
+        A curated selection of projects showcasing thoughtful design, solid architecture, and focused product features across both frontend and backend development. **Scroll right to view more projects.**
+    </p>
+
+    <div class="flex overflow-x-auto space-x-8 pb-4 flex-nowrap">
+
+        <div class="min-w-[85%] sm:min-w-[60%] md:min-w-[45%] border p-6 rounded-lg shadow-lg bg-white flex-shrink-0">
+            <div class="space-y-4">
+                <div class="h-48 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500">
+                    Project Image Placeholder
+                </div>
+                
+                <h4 class="text-xl font-bold pt-2">E-commerce Microservices Platform</h4>
+                <p class="text-gray-600 text-sm">
+                    A highly scalable e-commerce solution built on a microservices architecture. Features include payment gateway integration, secure user authentication, and a robust inventory system.
+                </p>
+                <div class="flex space-x-2 text-xs font-medium">
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">Node.js</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">React</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">PostgreSQL</span>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline block pt-2">Live Demo →</a>
+            </div>
+        </div>
+
+        <div class="min-w-[85%] sm:min-w-[60%] md:min-w-[45%] border p-6 rounded-lg shadow-lg bg-white flex-shrink-0">
+            <div class="space-y-4">
+                <div class="h-48 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500">
+                    Project Image Placeholder
+                </div>
+                
+                <h4 class="text-xl font-bold pt-2">Real-time Analytics Dashboard</h4>
+                <p class="text-gray-600 text-sm">
+                    Interactive dashboard showing performance metrics, charts, and data visualizations. Optimized for large datasets and real-time updates using WebSockets and a dedicated caching layer.
+                </p>
+                <div class="flex space-x-2 text-xs font-medium">
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">Vue.js</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">D3.js</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">Express</span>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline block pt-2">Live Demo →</a>
+            </div>
+        </div>
+        
+        <div class="min-w-[85%] sm:min-w-[60%] md:min-w-[45%] border p-6 rounded-lg shadow-lg bg-white flex-shrink-0">
+            <div class="space-y-4">
+                <div class="h-48 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500">
+                    Project Image Placeholder
+                </div>
+                
+                <h4 class="text-xl font-bold pt-2">Internal Tooling System</h4>
+                <p class="text-gray-600 text-sm">
+                    A bespoke CRUD system for managing internal company resources and workflows, designed with a focus on administrative efficiency and security protocols.
+                </p>
+                <div class="flex space-x-2 text-xs font-medium">
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">Python/Django</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">HTML/CSS</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">CI/CD</span>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline block pt-2">Live Demo →</a>
+            </div>
+        </div>
+        
+        <div class="min-w-[85%] sm:min-w-[60%] md:min-w-[45%] border p-6 rounded-lg shadow-lg bg-white flex-shrink-0">
+            <div class="space-y-4">
+                <div class="h-48 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500">
+                    Project Image Placeholder
+                </div>
+                
+                <h4 class="text-xl font-bold pt-2">GraphQL Micro-blogging API</h4>
+                <p class="text-gray-600 text-sm">
+                    A performant backend service built with GraphQL for efficient data fetching, complete with user authentication, post management, and comment threading.
+                </p>
+                <div class="flex space-x-2 text-xs font-medium">
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">GraphQL</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">MongoDB</span>
+                    <span class="bg-gray-200 px-3 py-1 rounded-full">Docker</span>
+                </div>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline block pt-2">Live Demo →</a>
+            </div>
+        </div>
+
+    </div>
+    </section>
+        <section id="about" class="py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="h-64 w-full bg-gray-900 rounded-lg flex items-center justify-center text-white text-lg">
+                        Statistics Graphic Placeholder
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 text-center">
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="text-4xl font-extrabold text-blue-600">8+</p>
+                            <p class="text-gray-600">Years Experience</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <p class="text-4xl font-extrabold text-blue-600">20+</p>
+                            <p class="text-gray-600">Projects Completed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <h2 class="text-4xl font-bold mb-2">About Me</h2>
+                    <h3 class="text-2xl font-semibold text-blue-600">Digital Craftsman & Problem Solver</h3>
+
+                    <p class="text-gray-600">
+                        I’m Alex Johnson, a full stack developer dedicated to delivering end-to-end solutions. I specialize in bridging the gap between elegant frontend design and powerful, efficient backend architecture.
+                    </p>
+                    <p class="text-gray-600">
+                        My focus is on system reliability, clean code, and cloud deployment, ensuring every application I build is scalable, maintainable, and performs under load. I enjoy turning complex business requirements into functional, visually refined products.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">Frontend</h4>
+                            <p class="text-sm text-gray-600">React, Vue, TypeScript, Redux, UI/UX</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">Backend</h4>
+                            <p class="text-sm text-gray-600">Node.js, Python/Django, Microservices, REST/GraphQL</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">Core</h4>
+                            <p class="text-sm text-gray-600">System Architecture, Cloud Services (AWS/Azure), CI/CD</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20">
+            <h2 class="text-4xl font-bold mb-2">Tech Stack</h2>
+            <h3 class="text-2xl font-semibold text-blue-600 mb-12">Tools & Technologies</h3>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">HTML</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">CSS</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">JavaScript (ES6+)</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">React</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">Node.js</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">Express</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">PostgreSQL</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">MongoDB</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">Docker</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">AWS</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">Git</div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center font-medium">Figma (for Design)</div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20">
+            <h2 class="text-4xl font-bold mb-2">Contact</h2>
+            <h3 class="text-2xl font-semibold text-blue-600 mb-12">Let's Build Something Great</h3>
+            <p class="text-gray-600 mb-8">
+                Open for freelance, contract, and collaborative projects. Reach out to discuss your next big idea.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
+                        Send Message
+                    </button>
+                </form>
+
+                <div class="space-y-6 p-6 bg-gray-100 rounded-lg shadow-inner flex flex-col justify-center">
+                    <div class="text-lg">
+                        <p class="text-gray-500">Email me at</p>
+                        <a href="mailto:developer.alex.johnson@example.com" class="text-blue-600 font-semibold hover:underline">
+                            developer.alex.johnson@example.com
+                        </a>
+                    </div>
+                    <div class="text-lg">
+                        <p class="text-gray-500">Call me at</p>
+                        <a href="tel:+15551234567" class="text-blue-600 font-semibold hover:underline">
+                            +1 (555) 123-4567
+                        </a>
+                    </div>
+                    <div class="text-lg">
+                        <p class="text-gray-500">Location</p>
+                        <p class="font-semibold">
+                            Major Tech Hub (e.g., San Francisco, CA)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-16 py-8 border-t border-gray-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm">
+            &copy; Alex Johnson. All rights reserved. <br>
+            Built with HTML & CSS
+        </div>
+    </footer>
+
+</body>
+</html>
